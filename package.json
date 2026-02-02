@@ -1,0 +1,23 @@
+{
+  "name": "@lucasdinonolte/personal-tools",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "A collection of tools that I use for my work designing using code",
+  "license": "MIT",
+  "author": "Lucas Dino Nolte <hello@lucas-nolte.com>",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.mts",
+  "scripts": {
+    "build": "tsdown",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsdown": "^0.20.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
